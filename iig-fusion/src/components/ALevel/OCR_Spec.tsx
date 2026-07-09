@@ -7,7 +7,11 @@ function OCR_Spec() {
       <h4>H046, H446</h4>
       <p>
         Content on this site based upon the syllabus described by{" "}
-        <a href="https://www.ocr.org.uk/Images/170844-specification-accredited-a-level-gce-computer-science-h446.pdf">
+        <a
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://www.ocr.org.uk/Images/170844-specification-accredited-a-level-gce-computer-science-h446.pdf"
+        >
           Cambridge OCR
         </a>
       </p>

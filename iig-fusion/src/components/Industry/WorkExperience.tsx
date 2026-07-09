@@ -13,7 +13,11 @@ function WorkExperience() {
         <a href="mailto:ratracejoe@hotmail.com">Joe Sharp</a>. It is for a real
         local charity.
       </p>
-      <a href="https://github.com/JoeSharp/strength-difficulties-questionnaire">
+      <a
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://github.com/JoeSharp/strength-difficulties-questionnaire"
+      >
         GitHub Repository
       </a>
       <p>Potential projects</p>

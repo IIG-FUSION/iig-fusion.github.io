@@ -132,7 +132,7 @@ function ALeveNavLinks({
     <ul className={getSubnavClassName("A-Level", activeSections)}>
       <li>
         <Link to="/a-level/ocr-spec" onClick={onClose}>
-          OCR Specification
+          Curriculum Support
         </Link>
       </li>
       <li>

@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 function Terminology() {
   return (
     <main>
@@ -239,7 +241,8 @@ function Terminology() {
       <details>
         <summary>Normalisation</summary>A process of organising data in the
         database. This is used to reduce duplication and improve data integrity.
-        Please continue to <a href="./norm.html">Normalisation</a> for further
+        Please continue to&nbsp;{" "}
+        <Link to="../normalisation">Normalisation</Link>&nbsp; for further
         details and examples.
       </details>
       <details>
@@ -248,10 +251,11 @@ function Terminology() {
         the critical aspects of a database to ensure the data desired is stored
         and can be effectively queried. Some DBMS may autogenerate an ERD of an
         existing database. You can create an ERD prior to creating a database.
-        Please continue to <a href="./erd.html">
+        Please continue to &nbsp;
+        <Link to="../entity-relationship-diagrams">
           Entity Relationship Diagram
-        </a>{" "}
-        for further details and examples.
+        </Link>
+        &nbsp; for further details and examples.
       </details>
     </main>
   );

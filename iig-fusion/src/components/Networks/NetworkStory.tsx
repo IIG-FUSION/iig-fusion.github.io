@@ -244,10 +244,18 @@ function Networks() {
         then indistinguishable from working at the office.
       </p>
       <p>
-        <a href="https://www.bbc.co.uk/bitesize/guides/zvspfcw/revision/7">
+        <a
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://www.bbc.co.uk/bitesize/guides/zvspfcw/revision/7"
+        >
           BBC Bitesize LAN
         </a>
-        <a href="https://www.teach-ict.com/2016/GCSE\_Computing/OCR\_J276/1\_4\_wired\_wireless\_networks/virtual\_networks/miniweb/pg2.php">
+        <a
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://www.teach-ict.com/2016/GCSE\_Computing/OCR\_J276/1\_4\_wired\_wireless\_networks/virtual\_networks/miniweb/pg2.php"
+        >
           Teach ICT - LAN
         </a>
       </p>

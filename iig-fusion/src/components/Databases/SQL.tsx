@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import WarningBox from "../WarningBox";
 
 function SQL() {
@@ -79,9 +80,9 @@ function SQL() {
             and Name (varchar). You must set the columnName and dataType but
             your attributes may have no constraints. For simplicity we will use
             the data types outlined in{" "}
-            <a href="./norm.html">
+            <Link to="../terminology">
               Terminology (Field aka Attribute aka 'Column')
-            </a>
+            </Link>
             . Or alternatively they may use one or more of the following
             constraints:
             <ul>
