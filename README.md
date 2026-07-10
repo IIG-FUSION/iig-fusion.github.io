@@ -7,7 +7,7 @@ Some of the contributors to this site will be non software developers, so you ma
 You will need
 
 - A GitHub account
-- Write access to the repository (ask...probably [Joe Sharp](mailto:joe.martin.sharp@gmail.com))
+- Write access to the repository (email the Outreach CACI mailbox [CACI Outreach](mailto:outreach@caci.co.uk))
 - A code editor
 - Node JS (this provides the JavaScript runtime)
 - Git
