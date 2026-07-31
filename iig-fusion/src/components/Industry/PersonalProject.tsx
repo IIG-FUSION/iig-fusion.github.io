@@ -1,16 +1,114 @@
-const RustLink = () => <a href="https://www.rust-lang.org/learn">Rust</a>;
+const ReactLink = () => (
+  <a href="https://react.dev/learn" target="_blank" rel="noopener noreferrer">
+    React
+  </a>
+);
+const AngularLink = () => (
+  <a href="https://angular.io/start" target="_blank" rel="noopener noreferrer">
+    Angular
+  </a>
+);
+const TypescriptLink = () => (
+  <a
+    href="https://www.typescriptlang.org/docs/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    TypeScript
+  </a>
+);
+const RustLink = () => (
+  <a
+    href="https://www.rust-lang.org/learn"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Rust
+  </a>
+);
 const GoLink = () => (
-  <a href="https://go.dev/doc/tutorial/getting-started">Go</a>
+  <a
+    href="https://go.dev/doc/tutorial/getting-started"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Go
+  </a>
 );
-const JavaLink = () => <a href="https://www.w3schools.com/java/">Java</a>;
-const SQLLink = () => <a href="https://www.w3schools.com/sql/">SQL</a>;
+const JavaLink = () => (
+  <a
+    href="https://www.w3schools.com/java/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Java
+  </a>
+);
+const SQLLink = () => (
+  <a
+    href="https://www.w3schools.com/sql/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    SQL
+  </a>
+);
 const SpringBootLink = () => (
-  <a href="https://spring.io/projects/spring-boot">Spring Boot</a>
+  <a
+    href="https://spring.io/projects/spring-boot"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Spring Boot
+  </a>
 );
-const DockerLink = () => <a href="https://www.docker.com/">Docker</a>;
-const NginxLink = () => <a href="https://www.nginx.com/">Nginx</a>;
-const MakeLink = () => <a href="https://www.gnu.org/software/make/">Make</a>;
-const JustLink = () => <a href="https://github.com/casey/just">Just</a>;
+const DockerLink = () => (
+  <a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer">
+    Docker
+  </a>
+);
+const NginxLink = () => (
+  <a href="https://www.nginx.com/" target="_blank" rel="noopener noreferrer">
+    Nginx
+  </a>
+);
+const MakeLink = () => (
+  <a
+    href="https://www.gnu.org/software/make/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Make
+  </a>
+);
+const JustLink = () => (
+  <a
+    href="https://github.com/casey/just"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Just
+  </a>
+);
+
+const SDQProjectLink = () => (
+  <a
+    href="https://github.com/JoeSharp/strength-difficulties-questionnaire"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Strengths and Difficulties Questionnaire
+  </a>
+);
+const SportsDayProjectLink = () => (
+  <a
+    href="https://github.com/JoeSharp/sports-day"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Sports Day
+  </a>
+);
 
 function PersonalProject() {
   return (
@@ -75,13 +173,13 @@ function PersonalProject() {
       </p>
       <ul>
         <li>
-          <a href="https://react.dev/learn">Learn React</a>
+          Learn <ReactLink />
         </li>
         <li>
-          <a href="https://angular.io/start">Learn Angular</a>
+          Learn <AngularLink />
         </li>
         <li>
-          <a href="https://www.typescriptlang.org/docs/">Learn TypeScript</a>
+          Learn <TypescriptLink />
         </li>
       </ul>
       <p></p>
@@ -93,9 +191,9 @@ function PersonalProject() {
       </p>
       <p>
         <JavaLink /> is extremely popular in goverment projects (and elsewhere)
-        and the framework Spring Boot is a good choice for building RESTful
-        APIs. If you are looking for a more modern language, I would suggest{" "}
-        <RustLink /> or <GoLink />. Both of these languages are gaining
+        and the framework <SpringBootLink /> is a good choice for building
+        RESTful APIs. If you are looking for a more modern language, I would
+        suggest <RustLink /> or <GoLink />. Both of these languages are gaining
         popularity in industry and have good support for building web services.
       </p>
       <p>
@@ -182,15 +280,13 @@ function PersonalProject() {
       <h2 id="personal-projects">Example Personal Projects</h2>
       <ul>
         <li>
-          <a href="https://github.com/JoeSharp/strength-difficulties-questionnaire">
-            Strengths and Difficulties Questionnaire
-          </a>
+          <SDQProjectLink />
           <p>
             This is under active development, so it does work up to a point.
           </p>
         </li>
         <li>
-          <a href="https://github.com/JoeSharp/sports-day">Sports Day</a>
+          <SportsDayProjectLink />
           <p>
             This is not particularly well developed, but it does establish the
             stack described above. It also contains examples of system testing.
