@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import CurriculumMap from "./CurriculumMap";
 
 function ALevel() {
   return (
@@ -17,6 +18,7 @@ function ALevel() {
           </Link>
         </li>
       </ul>
+      <CurriculumMap />
     </main>
   );
 }

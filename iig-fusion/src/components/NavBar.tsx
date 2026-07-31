@@ -90,6 +90,11 @@ function IndustryNavLinks({
           Work Experience
         </Link>
       </li>
+      <li>
+        <Link to="/industry/personal-project" onClick={onClose}>
+          Personal Project
+        </Link>
+      </li>
     </ul>
   );
 }

@@ -31,6 +31,7 @@ import Industry from "./components/Industry/Industry";
 import IndustryProfiles from "./components/Industry/IndustryProfiles";
 import WorkExperience from "./components/Industry/WorkExperience";
 import SDLC from "./components/Industry/SDLC";
+import PersonalProject from "./components/Industry/PersonalProject";
 
 // Programming
 import Programming from "./components/Programming/Programming";
@@ -115,6 +116,10 @@ export const ROUTES: RouteObject[] = [
           {
             path: "work-experience",
             element: <WorkExperience />,
+          },
+          {
+            path: "personal-project",
+            element: <PersonalProject />,
           },
         ],
       },
