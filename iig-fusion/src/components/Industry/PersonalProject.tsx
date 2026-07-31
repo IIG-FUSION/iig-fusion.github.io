@@ -34,7 +34,7 @@ const DockerLink = () => (
   <ExternalLink href="https://www.docker.com/">Docker</ExternalLink>
 );
 const NginxLink = () => (
-  <ExternalLink href="https://www.nginx.com/">Nginx</ExternalLink>
+  <ExternalLink href="https://www.nginx.org/en">Nginx</ExternalLink>
 );
 const MakeLink = () => (
   <ExternalLink href="https://www.gnu.org/software/make/">Make</ExternalLink>
