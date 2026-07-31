@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import ExternalLink from "../ExternalLink";
 
 function OCR_Spec() {
   return (
@@ -7,13 +8,9 @@ function OCR_Spec() {
       <h4>H046, H446</h4>
       <p>
         Content on this site based upon the syllabus described by{" "}
-        <a
-          target="_blank"
-          rel="noopener noreferrer"
-          href="https://www.ocr.org.uk/Images/170844-specification-accredited-a-level-gce-computer-science-h446.pdf"
-        >
+        <ExternalLink href="https://www.ocr.org.uk/Images/170844-specification-accredited-a-level-gce-computer-science-h446.pdf">
           Cambridge OCR
-        </a>
+        </ExternalLink>
       </p>
       <p>
         Whilst the syllabus covers a wider range of topics this site focuses on:

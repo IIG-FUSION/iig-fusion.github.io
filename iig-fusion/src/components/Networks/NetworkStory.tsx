@@ -3,6 +3,7 @@ import img_2 from "../../assets/gitbook/image (2).png";
 import img_3 from "../../assets/gitbook/image (3).png";
 import img_4 from "../../assets/gitbook/image (4).png";
 import img_5 from "../../assets/gitbook/image (5).png";
+import ExternalLink from "../ExternalLink";
 function Networks() {
   return (
     <main>
@@ -244,20 +245,12 @@ function Networks() {
         then indistinguishable from working at the office.
       </p>
       <p>
-        <a
-          target="_blank"
-          rel="noopener noreferrer"
-          href="https://www.bbc.co.uk/bitesize/guides/zvspfcw/revision/7"
-        >
+        <ExternalLink href="https://www.bbc.co.uk/bitesize/guides/zvspfcw/revision/7">
           BBC Bitesize LAN
-        </a>
-        <a
-          target="_blank"
-          rel="noopener noreferrer"
-          href="https://www.teach-ict.com/2016/GCSE\_Computing/OCR\_J276/1\_4\_wired\_wireless\_networks/virtual\_networks/miniweb/pg2.php"
-        >
+        </ExternalLink>
+        <ExternalLink href="https://www.teach-ict.com/2016/GCSE\_Computing/OCR\_J276/1\_4\_wired\_wireless\_networks/virtual\_networks/miniweb/pg2.php">
           Teach ICT - LAN
-        </a>
+        </ExternalLink>
       </p>
       <h2>Cisco Packet Tracer</h2>
 

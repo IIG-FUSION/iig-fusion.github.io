@@ -1,113 +1,57 @@
+import ExternalLink from "../ExternalLink";
+
 const ReactLink = () => (
-  <a href="https://react.dev/learn" target="_blank" rel="noopener noreferrer">
-    React
-  </a>
+  <ExternalLink href="https://react.dev/learn">React</ExternalLink>
 );
 const AngularLink = () => (
-  <a href="https://angular.io/start" target="_blank" rel="noopener noreferrer">
-    Angular
-  </a>
+  <ExternalLink href="https://angular.io/start">Angular</ExternalLink>
 );
 const TypescriptLink = () => (
-  <a
-    href="https://www.typescriptlang.org/docs/"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+  <ExternalLink href="https://www.typescriptlang.org/docs/">
     TypeScript
-  </a>
+  </ExternalLink>
 );
 const RustLink = () => (
-  <a
-    href="https://www.rust-lang.org/learn"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Rust
-  </a>
+  <ExternalLink href="https://www.rust-lang.org/learn">Rust</ExternalLink>
 );
 const GoLink = () => (
-  <a
-    href="https://go.dev/doc/tutorial/getting-started"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+  <ExternalLink href="https://go.dev/doc/tutorial/getting-started">
     Go
-  </a>
+  </ExternalLink>
 );
 const JavaLink = () => (
-  <a
-    href="https://www.w3schools.com/java/"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Java
-  </a>
+  <ExternalLink href="https://www.w3schools.com/java/">Java</ExternalLink>
 );
 const SQLLink = () => (
-  <a
-    href="https://www.w3schools.com/sql/"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    SQL
-  </a>
+  <ExternalLink href="https://www.w3schools.com/sql/">SQL</ExternalLink>
 );
 const SpringBootLink = () => (
-  <a
-    href="https://spring.io/projects/spring-boot"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+  <ExternalLink href="https://spring.io/projects/spring-boot">
     Spring Boot
-  </a>
+  </ExternalLink>
 );
 const DockerLink = () => (
-  <a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer">
-    Docker
-  </a>
+  <ExternalLink href="https://www.docker.com/">Docker</ExternalLink>
 );
 const NginxLink = () => (
-  <a href="https://www.nginx.com/" target="_blank" rel="noopener noreferrer">
-    Nginx
-  </a>
+  <ExternalLink href="https://www.nginx.com/">Nginx</ExternalLink>
 );
 const MakeLink = () => (
-  <a
-    href="https://www.gnu.org/software/make/"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Make
-  </a>
+  <ExternalLink href="https://www.gnu.org/software/make/">Make</ExternalLink>
 );
 const JustLink = () => (
-  <a
-    href="https://github.com/casey/just"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Just
-  </a>
+  <ExternalLink href="https://github.com/casey/just">Just</ExternalLink>
 );
 
 const SDQProjectLink = () => (
-  <a
-    href="https://github.com/JoeSharp/strength-difficulties-questionnaire"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+  <ExternalLink href="https://github.com/JoeSharp/strength-difficulties-questionnaire">
     Strengths and Difficulties Questionnaire
-  </a>
+  </ExternalLink>
 );
 const SportsDayProjectLink = () => (
-  <a
-    href="https://github.com/JoeSharp/sports-day"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
+  <ExternalLink href="https://github.com/JoeSharp/sports-day">
     Sports Day
-  </a>
+  </ExternalLink>
 );
 
 function PersonalProject() {
