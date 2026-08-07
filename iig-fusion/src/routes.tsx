@@ -26,16 +26,23 @@ import SettingUpWebServer from "./components/Networks/SettingUpWebServer";
 import NetworkStory from "./components/Networks/NetworkStory";
 
 // Industry
+import type { SectionName } from "./components/NavBar";
 import Industry from "./components/Industry/Industry";
 import IndustryProfiles from "./components/Industry/IndustryProfiles";
 import WorkExperience from "./components/Industry/WorkExperience";
 import SDLC from "./components/Industry/SDLC";
+import PersonalProject from "./components/Industry/PersonalProject";
+
+// Programming
+import Programming from "./components/Programming/Programming";
+import OOP from "./components/Programming/OOP";
+import PhysicsSimulation from "./components/Programming/PhysicsSimulation";
 
 // Root
 import App from "./App";
 
 export type NavHandle = {
-  navSection: string;
+  navSection: SectionName;
 };
 
 function ErrorPage() {
@@ -110,6 +117,10 @@ export const ROUTES: RouteObject[] = [
             path: "work-experience",
             element: <WorkExperience />,
           },
+          {
+            path: "personal-project",
+            element: <PersonalProject />,
+          },
         ],
       },
       {
@@ -181,6 +192,24 @@ export const ROUTES: RouteObject[] = [
                 <SQLPlayground />
               </SQLJsProvider>
             ),
+          },
+        ],
+      },
+      {
+        path: "programming",
+        handle: { navSection: "Programming" },
+        children: [
+          {
+            index: true,
+            element: <Programming />,
+          },
+          {
+            path: "oop",
+            element: <OOP />,
+          },
+          {
+            path: "physics-simulation",
+            element: <PhysicsSimulation />,
           },
         ],
       },

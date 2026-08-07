@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import img_58 from "../../assets/gitbook/image (58).png";
 import img_57 from "../../assets/gitbook/image (57).png";
 import img_56 from "../../assets/gitbook/image (56).png";
@@ -17,7 +18,7 @@ function SettingUpDHCP() {
         built on this page:
       </p>
       <p>
-        <a href="./setting-up-web-server">setting-up-web-server</a>
+        <Link to="./setting-up-web-server">setting-up-web-server</Link>
       </p>
 
       <h2>Setup DHCP on the Server</h2>

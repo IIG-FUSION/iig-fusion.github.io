@@ -1,3 +1,5 @@
+import ExternalLink from "../ExternalLink";
+
 function WorkExperience() {
   return (
     <div>
@@ -10,12 +12,12 @@ function WorkExperience() {
       <h2>Strengths & Difficulties Questionnaire</h2>
       <p>
         This is a personal project of{" "}
-        <a href="mailto:ratracejoe@hotmail.com">Joe Sharp</a>. It is for a real
+        <a href="mailto:outreach@caci.co.uk">Joe Sharp</a>. It is for a real
         local charity.
       </p>
-      <a href="https://github.com/JoeSharp/strength-difficulties-questionnaire">
+      <ExternalLink href="https://github.com/JoeSharp/strength-difficulties-questionnaire">
         GitHub Repository
-      </a>
+      </ExternalLink>
       <p>Potential projects</p>
       <ul>
         <li>Adding auditing</li>

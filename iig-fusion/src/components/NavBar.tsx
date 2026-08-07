@@ -10,12 +10,22 @@ type Props = {
 };
 
 type SectionNavProps = Pick<Props, "onClose"> & {
-  activeSections?: string[];
+  activeSections?: SectionName[];
 };
 
-const EMPTY_SECTIONS: string[] = [];
+const EMPTY_SECTIONS: SectionName[] = [];
 
-function getSubnavClassName(section: string, activeSections: string[]) {
+export type SectionName =
+  | "Networks"
+  | "Industry"
+  | "Programming"
+  | "Databases"
+  | "A-Level";
+
+function getSubnavClassName(
+  section: SectionName,
+  activeSections: SectionName[],
+) {
   return `subnav ${!activeSections.includes(section) ? "collapsed" : ""}`;
 }
 
@@ -80,6 +90,31 @@ function IndustryNavLinks({
           Work Experience
         </Link>
       </li>
+      <li>
+        <Link to="/industry/personal-project" onClick={onClose}>
+          Personal Project
+        </Link>
+      </li>
+    </ul>
+  );
+}
+
+function ProgrammingNavLinks({
+  onClose = NO_OP,
+  activeSections = EMPTY_SECTIONS,
+}: SectionNavProps) {
+  return (
+    <ul className={getSubnavClassName("Programming", activeSections)}>
+      <li>
+        <Link to="/programming/oop" onClick={onClose}>
+          Object Oriented Programming
+        </Link>
+      </li>
+      <li>
+        <Link to="/programming/physics-simulation" onClick={onClose}>
+          Physics Simulation Activity
+        </Link>
+      </li>
     </ul>
   );
 }
@@ -132,7 +167,7 @@ function ALeveNavLinks({
     <ul className={getSubnavClassName("A-Level", activeSections)}>
       <li>
         <Link to="/a-level/ocr-spec" onClick={onClose}>
-          OCR Specification
+          Curriculum Support
         </Link>
       </li>
       <li>
@@ -146,12 +181,11 @@ function ALeveNavLinks({
 
 function NavBar({ navRef, onClose = NO_OP }: Props) {
   const matches = (useMatches() as Array<{ handle?: NavHandle }>) || [];
-  const activeSections: string[] =
+  const activeSections: SectionName[] =
     matches
       .map((m) => m.handle?.navSection)
       .filter(Boolean)
-      .map((d) => d as string) || EMPTY_SECTIONS;
-
+      .map((d) => d as SectionName) || EMPTY_SECTIONS;
   return (
     <nav className="sidebar" ref={navRef}>
       <h2>IIG Fusion</h2>
@@ -185,6 +219,15 @@ function NavBar({ navRef, onClose = NO_OP }: Props) {
             Databases
           </Link>
           <DatabaseNavLinks activeSections={activeSections} onClose={onClose} />
+        </li>
+        <li>
+          <Link to="/programming" onClick={onClose}>
+            Programming
+          </Link>
+          <ProgrammingNavLinks
+            activeSections={activeSections}
+            onClose={onClose}
+          />
         </li>
       </ul>
     </nav>

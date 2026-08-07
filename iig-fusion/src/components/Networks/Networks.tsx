@@ -1,3 +1,4 @@
+import ExternalLink from "../ExternalLink";
 import { NetworkNavLinks } from "../NavBar";
 
 function Networks() {
@@ -20,13 +21,9 @@ function Networks() {
         order.
       </p>
       <NetworkNavLinks />
-      <a
-        href="https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
+      <ExternalLink href="https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US">
         Get Started with Cisco Packet Tracer
-      </a>
+      </ExternalLink>
       <p>
         Students will need to create a NetAcad account, which is free. This then
         allows them to access the Cisco Packet Tracer software and complete the
