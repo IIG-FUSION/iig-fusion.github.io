@@ -6,7 +6,19 @@ type UseSqlExerciseOptions = {
   setupSql: string;
 };
 
-function useSqlExercise({ setupSql }: UseSqlExerciseOptions) {
+export type UseSqlExerciseResult = {
+  isReady: boolean;
+  query: string;
+  setQuery: React.Dispatch<React.SetStateAction<string>>;
+  results: QueryExecResult[];
+  error: string | null;
+  runQuery: () => void;
+  reset: () => void;
+};
+
+function useSqlExercise({
+  setupSql,
+}: UseSqlExerciseOptions): UseSqlExerciseResult {
   const SQL = useSQLJs();
   const databaseRef = React.useRef<Database | null>(null);
   const [isReady, setIsReady] = React.useState(false);

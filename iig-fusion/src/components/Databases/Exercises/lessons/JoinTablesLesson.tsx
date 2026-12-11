@@ -1,4 +1,3 @@
-import ExerciseBackLink from "../components/ExerciseBackLink";
 import SqlExerciseWorkbench from "../components/SqlExerciseWorkbench";
 import JOIN_SETUP_SQL from "../sql/joinSetupSql";
 import useSqlExercise from "../hooks/useSqlExercise";
@@ -9,7 +8,6 @@ function JoinTablesLesson() {
 
   return (
     <main className={styles.lesson}>
-      <ExerciseBackLink />
       <h1>Join customers and orders</h1>
       <p>
         The <code>customers</code> table and the <code>orders</code> table are

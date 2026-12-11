@@ -1,4 +1,3 @@
-import ExerciseBackLink from "../components/ExerciseBackLink";
 import SqlExerciseWorkbench from "../components/SqlExerciseWorkbench";
 import ITEMS_SETUP_SQL from "../sql/itemsSetupSql";
 import useSqlExercise from "../hooks/useSqlExercise";
@@ -9,7 +8,6 @@ function GroupByLesson() {
 
   return (
     <main className={styles.lesson}>
-      <ExerciseBackLink />
       <h1>Count items by category</h1>
       <p>
         Use <code>COUNT</code> and <code>GROUP BY</code> to return each{" "}

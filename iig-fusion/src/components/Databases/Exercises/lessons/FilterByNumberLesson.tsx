@@ -1,4 +1,3 @@
-import ExerciseBackLink from "../components/ExerciseBackLink";
 import SqlExerciseWorkbench from "../components/SqlExerciseWorkbench";
 import ITEMS_SETUP_SQL from "../sql/itemsSetupSql";
 import useSqlExercise from "../hooks/useSqlExercise";
@@ -9,7 +8,6 @@ function FilterByNumberLesson() {
 
   return (
     <main className={styles.lesson}>
-      <ExerciseBackLink />
       <h1>Filter by number</h1>
       <p>
         The <code>items</code> table stores each item's <code>price</code> as a

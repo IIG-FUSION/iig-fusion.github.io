@@ -15,14 +15,9 @@ import Terminology from "./components/Databases/Terminology";
 import Normalisation from "./components/Databases/Normalisation";
 import SQLPlayground from "./components/Databases/SQLPlayground";
 import { SQLJsProvider } from "./components/Databases/SQLJsContext";
-import SelectColumnsLesson from "./components/Databases/Exercises/lessons/SelectColumnsLesson";
-import SelectByCriteriaLesson from "./components/Databases/Exercises/lessons/SelectByCriteriaLesson";
 import ExerciseIndex from "./components/Databases/Exercises/ExerciseIndex";
-import FilterByNumberLesson from "./components/Databases/Exercises/lessons/FilterByNumberLesson";
-import MultipleCriteriaLesson from "./components/Databases/Exercises/lessons/MultipleCriteriaLesson";
-import OrderByLesson from "./components/Databases/Exercises/lessons/OrderByLesson";
-import GroupByLesson from "./components/Databases/Exercises/lessons/GroupByLesson";
-import JoinTablesLesson from "./components/Databases/Exercises/lessons/JoinTablesLesson";
+import ExerciseSequenceLayout from "./components/Databases/Exercises/ExerciseSequenceLayout";
+import SQL_EXERCISES from "./components/Databases/Exercises/exerciseCatalog";
 
 // Networks
 import Networks from "./components/Networks/Networks";
@@ -203,63 +198,25 @@ export const ROUTES: RouteObject[] = [
           },
           {
             path: "exercises",
-            element: <ExerciseIndex />,
-          },
-          {
-            path: "exercises/select-by-criteria",
-            element: (
-              <SQLJsProvider>
-                <SelectByCriteriaLesson />
-              </SQLJsProvider>
-            ),
-          },
-          {
-            path: "exercises/select-columns",
-            element: (
-              <SQLJsProvider>
-                <SelectColumnsLesson />
-              </SQLJsProvider>
-            ),
-          },
-          {
-            path: "exercises/filter-by-number",
-            element: (
-              <SQLJsProvider>
-                <FilterByNumberLesson />
-              </SQLJsProvider>
-            ),
-          },
-          {
-            path: "exercises/multiple-criteria",
-            element: (
-              <SQLJsProvider>
-                <MultipleCriteriaLesson />
-              </SQLJsProvider>
-            ),
-          },
-          {
-            path: "exercises/order-by",
-            element: (
-              <SQLJsProvider>
-                <OrderByLesson />
-              </SQLJsProvider>
-            ),
-          },
-          {
-            path: "exercises/group-by",
-            element: (
-              <SQLJsProvider>
-                <GroupByLesson />
-              </SQLJsProvider>
-            ),
-          },
-          {
-            path: "exercises/join-tables",
-            element: (
-              <SQLJsProvider>
-                <JoinTablesLesson />
-              </SQLJsProvider>
-            ),
+            children: [
+              {
+                index: true,
+                element: <ExerciseIndex />,
+              },
+              {
+                element: (
+                  <SQLJsProvider>
+                    <ExerciseSequenceLayout />
+                  </SQLJsProvider>
+                ),
+                children: SQL_EXERCISES.map(
+                  ({ slug, component: ExerciseComponent }) => ({
+                    path: slug,
+                    element: <ExerciseComponent />,
+                  }),
+                ),
+              },
+            ],
           },
         ],
       },

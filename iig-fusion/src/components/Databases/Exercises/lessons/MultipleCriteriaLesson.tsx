@@ -1,4 +1,3 @@
-import ExerciseBackLink from "../components/ExerciseBackLink";
 import SqlExerciseWorkbench from "../components/SqlExerciseWorkbench";
 import ITEMS_SETUP_SQL from "../sql/itemsSetupSql";
 import useSqlExercise from "../hooks/useSqlExercise";
@@ -9,7 +8,6 @@ function MultipleCriteriaLesson() {
 
   return (
     <main className={styles.lesson}>
-      <ExerciseBackLink />
       <h1>Filter using two criteria</h1>
       <p>
         The <code>items</code> table contains a <code>category</code> and a{" "}

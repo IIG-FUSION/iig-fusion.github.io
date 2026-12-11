@@ -1,6 +1,5 @@
 import useSqlExercise from "../hooks/useSqlExercise";
 import ITEMS_SETUP_SQL from "../sql/itemsSetupSql";
-import ExerciseBackLink from "../components/ExerciseBackLink";
 import SqlExerciseWorkbench from "../components/SqlExerciseWorkbench";
 import styles from "../components/ExerciseControls.module.scss";
 
@@ -9,7 +8,6 @@ function SelectByCriteriaLesson() {
 
   return (
     <main className={styles.lesson}>
-      <ExerciseBackLink />
       <h1>Filter rows using a criterion</h1>
       <p>
         The <code>items</code> table has five fields: <code>item_id</code>,{" "}

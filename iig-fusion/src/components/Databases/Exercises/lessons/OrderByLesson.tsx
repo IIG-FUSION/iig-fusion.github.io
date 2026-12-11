@@ -1,4 +1,3 @@
-import ExerciseBackLink from "../components/ExerciseBackLink";
 import SqlExerciseWorkbench from "../components/SqlExerciseWorkbench";
 import ITEMS_SETUP_SQL from "../sql/itemsSetupSql";
 import useSqlExercise from "../hooks/useSqlExercise";
@@ -9,7 +8,6 @@ function OrderByLesson() {
 
   return (
     <main className={styles.lesson}>
-      <ExerciseBackLink />
       <h1>Sort query results</h1>
       <p>
         Write a query to return the <code>name</code> and <code>price</code> of
