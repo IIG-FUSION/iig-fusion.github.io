@@ -1,0 +1,58 @@
+@use "../../../styles/variables" as variables;
+
+.exerciseList {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.exerciseItem {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid variables.$border-light;
+}
+
+.exerciseDetails {
+  min-width: 0;
+}
+
+.exerciseTitle {
+  font-weight: 600;
+}
+
+.exerciseDescription {
+  margin: 0.35rem 0 0;
+  color: variables.$text-muted;
+}
+
+.completion {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 1rem;
+  height: 1rem;
+  accent-color: variables.$accent-red;
+}
+
+.clearButton {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 480px) {
+  .exerciseItem {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+
+  .completion {
+    justify-self: start;
+  }
+}

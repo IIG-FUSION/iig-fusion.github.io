@@ -16,8 +16,10 @@ import Normalisation from "./components/Databases/Normalisation";
 import SQLPlayground from "./components/Databases/SQLPlayground";
 import { SQLJsProvider } from "./components/Databases/SQLJsContext";
 import ExerciseIndex from "./components/Databases/Exercises/ExerciseIndex";
+import ExerciseProgressLayout from "./components/Databases/Exercises/ExerciseProgressLayout";
 import ExerciseSequenceLayout from "./components/Databases/Exercises/ExerciseSequenceLayout";
 import SQL_EXERCISES from "./components/Databases/Exercises/exerciseCatalog";
+import { ExerciseProgressProvider } from "./components/Databases/Exercises/hooks/ExerciseProgressContext";
 
 // Networks
 import Networks from "./components/Networks/Networks";
@@ -198,6 +200,11 @@ export const ROUTES: RouteObject[] = [
           },
           {
             path: "exercises",
+            element: (
+              <ExerciseProgressProvider>
+                <ExerciseProgressLayout />
+              </ExerciseProgressProvider>
+            ),
             children: [
               {
                 index: true,

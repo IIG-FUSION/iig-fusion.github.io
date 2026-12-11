@@ -8,6 +8,7 @@ type SqlExerciseWorkbenchProps = {
   setQuery: (query: string) => void;
   results: QueryExecResult[];
   error: string | null;
+  hasRun: boolean;
   runQuery: () => void;
   reset: () => void;
 };
@@ -18,6 +19,7 @@ function SqlExerciseWorkbench({
   setQuery,
   results,
   error,
+  hasRun,
   runQuery,
   reset,
 }: SqlExerciseWorkbenchProps) {
@@ -55,6 +57,20 @@ function SqlExerciseWorkbench({
       </div>
 
       {error && <p role="alert">{error}</p>}
+      {hasRun && !error && results.length === 0 && (
+        <p role="status">
+          Query ran successfully, but did not return a result table.
+        </p>
+      )}
+      {hasRun &&
+        !error &&
+        results.length > 0 &&
+        results.every((result) => result.values.length === 0) && (
+          <p role="status">
+            Query ran successfully, but returned no rows. Check that your
+            filter values match the data, including spelling.
+          </p>
+        )}
 
       {results.map((result, resultIndex) => (
         <table key={resultIndex}>
