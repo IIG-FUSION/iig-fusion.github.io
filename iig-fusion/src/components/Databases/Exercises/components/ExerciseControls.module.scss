@@ -1,0 +1,86 @@
+@use "../../../../styles/variables" as variables;
+
+.lesson {
+  code {
+    padding: 0.1em 0.3em;
+    border: 1px solid variables.$border-light;
+    border-radius: 0.25rem;
+    background: variables.$bg-card;
+    color: variables.$accent-red;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+}
+
+.queryLabel {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.queryInput {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  padding: 0.75rem;
+  resize: vertical;
+  border: 1px solid variables.$border-light;
+  border-radius: 0.5rem;
+  background: variables.$bg-card;
+  color: variables.$text-main;
+  font-family: "Fira Mono", "SFMono-Regular", Consolas, monospace;
+  font-size: 1rem;
+  line-height: 1.5;
+  tab-size: 2;
+
+  &:focus-visible {
+    outline: 2px solid variables.$accent-red;
+    outline-offset: 2px;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0.75rem 0;
+}
+
+.button {
+  padding: 0.6rem 1rem;
+  border: 1px solid variables.$border-light;
+  border-radius: 0.4rem;
+  font: inherit;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 2px solid variables.$accent-red;
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+}
+
+.primaryButton {
+  border-color: variables.$text-main;
+  background: variables.$text-main;
+  color: variables.$bg-dark;
+
+  &:hover:not(:disabled) {
+    background: variables.$text-muted;
+    border-color: variables.$text-muted;
+  }
+}
+
+.secondaryButton {
+  background: variables.$bg-card;
+  color: variables.$text-main;
+
+  &:hover:not(:disabled) {
+    border-color: variables.$text-main;
+  }
+}

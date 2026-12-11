@@ -155,6 +155,11 @@ function DatabaseNavLinks({
           SQL Playground
         </Link>
       </li>
+      <li>
+        <Link to="/databases/exercises" onClick={onClose}>
+          SQL Exercises
+        </Link>
+      </li>
     </ul>
   );
 }
